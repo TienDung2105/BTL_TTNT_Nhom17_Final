@@ -1,1 +1,5 @@
-frontend/index.html -linguist-detectable
+# Count the Python AI implementation in repository language statistics.
+*.py linguist-language=Python linguist-detectable=true
+
+# The HTML file bundles the interface, CSS, JavaScript, and sample images.
+frontend/** linguist-detectable=false
