@@ -15,9 +15,7 @@
 <symbol id="search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></symbol>
 <symbol id="reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
 <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
 <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M8 14a7 7 0 1 1 8 0c-1 1-1 2-1 4H9c0-2 0-3-1-4Z"/></symbol>
-<symbol id="image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 6-6 4 4 3-3 5 5"/></symbol>
 <symbol id="alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 4h.01"/></symbol>
 </defs></svg>
 <a class="skip-link" href="#workspace">Đến khu vực tìm kiếm</a>
@@ -37,7 +35,7 @@
 <div class="actions"><button id="searchBtn" class="btn btn-primary" type="button" disabled><svg aria-hidden="true"><use href="#search"/></svg><span id="searchLabel">Tìm ảnh tương tự</span></button><button id="clearBtn" class="btn btn-secondary" type="button" aria-label="Xóa ảnh và kết quả" title="Xóa ảnh và kết quả"><svg aria-hidden="true"><use href="#reset"/></svg></button></div><p id="message" class="message" role="status" aria-live="polite">Chọn một ảnh để bắt đầu khám phá.</p>
 <details class="settings"><summary>Cài đặt kết nối<svg aria-hidden="true"><use href="#chevron"/></svg></summary><label for="apiBase">Địa chỉ Backend API</label><input id="apiBase" class="api-base" type="url" value="http://127.0.0.1:8000" spellcheck="false"><button id="reconnectBtn" class="btn btn-secondary" type="button">Kiểm tra kết nối</button></details></div>
 <section id="tips" class="tips"><h3><svg aria-hidden="true"><use href="#bulb"/></svg>Để tìm đúng thứ bạn thích</h3><p>Chọn ảnh có một sản phẩm chính, nhìn rõ kiểu dáng và màu sắc. Hạn chế nền phức tạp hoặc ảnh quá tối.</p></section></aside>
-<section class="results-panel" aria-labelledby="resultsTitle"><div class="toolbar"><div><h2 id="resultsTitle">Không gian khám phá</h2><div id="resultCount" class="count" aria-live="polite">Những sản phẩm tương tự sẽ xuất hiện ở đây</div></div><span class="view-label"><svg aria-hidden="true"><use href="#grid"/></svg>Dạng lưới</span></div><div id="results" class="results" aria-busy="false"></div>
+<section class="results-panel" aria-labelledby="resultsTitle"><div class="toolbar"><div><h2 id="resultsTitle">Kết quả tìm kiếm</h2><div id="resultCount" class="count" aria-live="polite">Chưa có kết quả</div></div></div><div id="results" class="results" aria-busy="false"></div>
 <section class="examples" aria-labelledby="examplesTitle"><div class="examples-header"><h3 id="examplesTitle">Chưa có ảnh? Thử một mẫu</h3><span>Chọn ảnh để bắt đầu tìm kiếm</span></div><div id="sampleList" class="sample-list"></div></section></section></div></main>
 <footer class="footer shell"><span>AI Image Retrieval · Tìm kiếm ảnh thời trang</span><span>ResNet50 &amp; Cosine Similarity</span></footer>
 </body></html>
