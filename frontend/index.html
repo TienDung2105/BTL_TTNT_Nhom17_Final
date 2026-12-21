@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
 <title>AI Image Retrieval — Khám phá qua hình ảnh</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111111'/%3E%3Cpath d='M12 8H8v4m12-4h4v4M8 20v4h4m12-4v4h-4m-8-6 3-3 3 3 2-2' fill='none' stroke='white' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;650;700;750&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Roboto+Condensed:wght@900&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
 <script src="./app.js" defer></script>
 </head>
@@ -23,8 +23,15 @@
 </defs></svg>
 <a class="skip-link" href="#workspace">Đến khu vực tìm kiếm</a>
 <header class="site-header"><div class="topbar shell"><a class="brand" href="./" aria-label="AI Image Retrieval — Trang chủ"><span class="brand-mark"><svg aria-hidden="true"><use href="#scan"/></svg></span>AI Image Retrieval</a><nav class="nav" aria-label="Điều hướng chính"><a href="#workspace">Tìm bằng hình ảnh</a><a href="#tips">Mẹo tìm kiếm</a><div id="status" class="status" role="status"><span class="dot"></span><span id="statusText">Đang kết nối</span></div></nav></div></header>
-<main class="shell"><section class="intro" aria-labelledby="pageTitle"><div><h1 id="pageTitle">Một bức ảnh.<br><span>Thêm nhiều lựa chọn.</span></h1><p>Tìm sản phẩm thời trang tương tự bằng AI. Bắt đầu từ hình ảnh bạn yêu thích.</p></div><div class="intro-note"><svg aria-hidden="true"><use href="#scan"/></svg>Khám phá qua hình ảnh</div></section>
-<div id="workspace" class="workspace"><aside aria-label="Ảnh và tùy chọn tìm kiếm"><div class="upload-panel"><div class="panel-title"><h2>Ảnh của bạn</h2><span class="formats-label">JPG / PNG / WEBP</span></div>
+<main class="shell">
+<section class="intro" aria-labelledby="pageTitle">
+  <div class="intro-content">
+    <h1 id="pageTitle">Tìm kiếm ảnh<br>thời trang</h1>
+    <p>Tải một bức ảnh để tìm quần áo, giày dép và phụ kiện có kiểu dáng hoặc màu sắc tương tự.</p>
+    <a class="btn intro-link" href="#workspace">Bắt đầu tìm kiếm <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+<div id="workspace" class="workspace" tabindex="-1"><aside aria-label="Ảnh và tùy chọn tìm kiếm"><div class="upload-panel"><div class="panel-title"><h2>Ảnh của bạn</h2><span class="formats-label">JPG / PNG / WEBP</span></div>
 <label id="dropzone" class="dropzone"><input id="fileInput" type="file" accept="image/jpeg,image/png,image/webp" aria-label="Chọn ảnh sản phẩm" aria-describedby="formats"><span id="uploadCopy" class="upload-copy"><span class="upload-icon"><svg aria-hidden="true"><use href="#upload"/></svg></span><strong>Kéo và thả ảnh vào đây</strong><span class="or">hoặc</span><span class="file-picker">Chọn ảnh</span></span><span id="preview" class="preview"><img id="previewImage" alt="Ảnh sản phẩm dùng để tìm kiếm"><span id="fileName" class="file-name"></span><span class="change-copy">Nhấn để đổi ảnh</span></span></label>
 <p id="formats" class="formats">Ảnh rõ nét giúp bạn tìm được kết quả phù hợp hơn.</p><div class="field"><div class="field-row"><label for="topK">Số lượng kết quả</label><output id="topKValue" for="topK" class="value-pill">10</output></div><input id="topK" type="range" min="1" max="50" value="10"><div class="range-labels"><span>1 kết quả</span><span>50 kết quả</span></div></div>
 <div class="actions"><button id="searchBtn" class="btn btn-primary" type="button" disabled><svg aria-hidden="true"><use href="#search"/></svg><span id="searchLabel">Tìm ảnh tương tự</span><svg aria-hidden="true"><use href="#arrow"/></svg></button><button id="clearBtn" class="btn btn-secondary" type="button" aria-label="Xóa ảnh và kết quả" title="Xóa ảnh và kết quả"><svg aria-hidden="true"><use href="#reset"/></svg></button></div><p id="message" class="message" role="status" aria-live="polite">Chọn một ảnh để bắt đầu khám phá.</p>
