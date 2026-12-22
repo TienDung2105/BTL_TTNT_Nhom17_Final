@@ -117,4 +117,7 @@ async def search_image(
         #Xoá file tạm
         if temp_path:
             Path(temp_path).unlink(missing_ok=True)
-            
+
+# Serve the frontend assets referenced by index.html.
+app.mount("/", StaticFiles(directory=BASE_DIR / "frontend"), name="frontend-static")
+
